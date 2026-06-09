@@ -1,0 +1,26 @@
+    -Quando a funçao tem um parametro é possivel fazer so com uma seta pra indicar.
+
+    -Nos exemplos estamos usando const pois ten que ser algo inalteravel.
+
+    -Na const de SETA nao precisa de parenteces e chave pois são só um parametro.
+
+    -Com 3 prarametros a funçao tem praticamente a mesma coisa.
+
+Base da funçao de seta:
+    (   ) => { }
+
+   FUNÇAO DE SETA    ARROW FUNCTION
+
+    oojetoS
+
+    pessoa = {
+        nome: "Wilson"
+        idade: "16"
+
+    }
+    pessoa.nome
+
+
+
+    for(){  }
+    MAP, FILTER, REDUCE são abreviaçoes do laço for
